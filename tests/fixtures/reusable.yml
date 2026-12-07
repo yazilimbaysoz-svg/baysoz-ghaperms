@@ -1,0 +1,6 @@
+name: Caller
+on: workflow_dispatch
+jobs:
+  call:
+    uses: org/repo/.github/workflows/reusable.yml@main
+    secrets: inherit
